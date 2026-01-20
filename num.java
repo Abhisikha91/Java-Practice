@@ -20,14 +20,12 @@ public class num{
         else if(num>guess){
             System.out.println("Number is smaller than the guessed element ");
         }
-        // else{
-        //     System.out.println("Invalid ");
-        // }
-       
-        
-
+         else{
+        System.out.println("Number not match ");
+        }
        }
     System.out.println("No of attempt taken" +count);
 
     }
+
 }
